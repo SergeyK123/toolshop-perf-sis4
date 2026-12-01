@@ -1,0 +1,18 @@
+date (local)      : 2026-12-01T13:40:17+05:00
+os                : macOS-15.5-arm64-arm-64bit-Mach-O
+machine           : arm64
+cpu               : Apple M1
+logical cpus      : 8
+python            : 3.13.7
+locust            : locust 2.47.0 from /Users/sergey/Desktop/SoftwareTesting_KBTU/perf-sis4/.venv/lib/python3.13/site-packages/locust (Python 3.13.7)
+git commit        : 503230b
+WORKERS           : 4
+FAST_SECONDS      : 0.02
+SLOW_SECONDS      : 0.20
+levels (users)    : [40, 80, 110, 140, 200]
+spawn rate        : 20 users/s
+run time per level: 90 s (stats reset when spawning is complete)
+data volume       : none (the target keeps no data)
+load generator    : Locust on the SAME machine as the target
+other load        : nothing else; browser, video calls and the GitHub runner closed
+power / network   : plugged in; VPN off
