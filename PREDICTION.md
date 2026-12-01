@@ -1,6 +1,6 @@
 # Prediction (written BEFORE the first run)
 
-Commit of this file: [[FILL: hash and date from `git log -1 --format='%h %ci' -- PREDICTION.md`]]
+Commit of this file: [[503230b 2026-12-01 13:27:41: hash and date from `git log -1 --format='%h %ci' -- PREDICTION.md`]]
 
 The arithmetic and the wording of this file were drafted with an AI assistant (see
 AI_APPENDIX.md). I checked every line by hand with a calculator before committing it.
